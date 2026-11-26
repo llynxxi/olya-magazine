@@ -79,6 +79,10 @@
   "image": "images/Clooney.jpg",
   "title": "George Clooney"
 },
+{
+  "image": "images/Zendaya.jpg",
+  "title": "Zendaya"
+},
   {
     "image": "images/Movies.jpg",
     "title": "Movies"
@@ -123,6 +127,10 @@
   "image": "images/IT.jpg",
   "title": "IT"
 },
+{
+    "image": "images/Alone.jpg",
+    "title": "Home Alone"
+  },
 {
   "image": "images/Vampire Diaries.jpg",
   "title": "Vampire Diaries"
